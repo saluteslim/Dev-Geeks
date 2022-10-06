@@ -4,9 +4,9 @@
   "main": "index.js",
   "license": "MIT",
   "scripts": {
-    "dev": "npm-run-all -p dev:*",
-    "dev:server": "nodemon src/server.js",
-    "dev:queue": "nodemon src/queue.js"
+    "dev": "node init && npm-run-all -p dev:*",
+    "dev:server": "node init && nodemon src/server.js",
+    "dev:queue": "node init && nodemon src/queue.js"
   },
   "dependencies": {
     "bull": "^3.11.0",
