@@ -1,7 +1,5 @@
 # NOTE : please import fpdf module before running this program
 from fpdf import FPDF
-import utils.transport
-import utils.session
 pdf = FPDF()
 pdf.add_page()
 pdf.set_font("Arial", size = 15)
